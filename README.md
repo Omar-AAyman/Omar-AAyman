@@ -41,6 +41,14 @@ Today I'm a Mid-Level Software Developer at Gap Cloud (since August 2025). I'm o
 | [paytabs-support-engineer-task](https://github.com/Omar-AAyman/paytabs-support-engineer-task) | Laravel 12 PayTabs hosted payment page (iFrame): checkout, refunds, stock locking, and payment logs |
 | [isagha-ecommerce-task](https://github.com/Omar-AAyman/isagha-ecommerce-task) | Laravel 12 store with cart, Paymob payments, and Socialite (Google / Facebook). [Live demo](https://isagha-ecommerce.kesug.com/) |
 | [New-Portfolio](https://github.com/Omar-AAyman/New-Portfolio) | Laravel 12 personal site with English/Arabic (RTL) support, a database-backed blog, and an AJAX contact form. [Live site](https://omarayman-portfolio.is-great.net/) |
+| [pixelforge-studio](https://github.com/Omar-AAyman/pixelforge-studio) | Laravel + Vue 3 + Inertia app for AI image generation: price estimates, status tracking, history, and simulated credits |
+
+### Also building
+
+| Project | What it is |
+| --- | --- |
+| [izmeel-studio](https://github.com/Omar-AAyman/izmeel-studio) | Next.js (App Router) + next-intl bilingual (EN/AR) marketing site with a contact API. [Live](https://izmeel-studio.vercel.app) |
+| [masar-shuttle](https://github.com/Omar-AAyman/masar-shuttle) | Frontend MVP for contracted shuttle lines in Cairo, with a separate view for each role. [Live](https://masar-shuttle.vercel.app) |
 
 ---
 
@@ -49,7 +57,7 @@ Today I'm a Mid-Level Software Developer at Gap Cloud (since August 2025). I'm o
 **Backend:** PHP 8.1–8.3 · Laravel 10 / 12 / 13 · MySQL · SQLite  
 **Laravel:** Sanctum · Filament v3 · Livewire · Blade · Socialite · queues · task scheduling  
 **APIs & payments:** REST · OpenAPI / Scramble · Postman · PayTabs · Paymob · Stripe  
-**Frontend (in Laravel apps):** Alpine.js · Tailwind (via Filament) · Bootstrap · JavaScript  
+**Frontend:** Vue 3 · Inertia · Next.js · TypeScript · Alpine.js · Tailwind · Bootstrap  
 **Also used:** Firebase (PHP SDK) · GitHub Actions · Pest / PHPUnit
 
 ---
