@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="360" viewBox="0 0 320 360" role="img" aria-label="mPDF, 104 million installs: one Arabic word on a page sent every internal link nowhere. Broken since 2018; fix sent.">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E1330"/><stop offset="1" stop-color="#232A5C"/></linearGradient><style>.t{font:700 28px Georgia,"Times New Roman",serif;fill:#F4F1E8}.s{font:400 15px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#A9AED6}.c{font:400 16px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#DCDDF0}.g{font:600 16px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#E9D9A6}.ar{font-family:"Geeza Pro","Al Nile","Noto Naskh Arabic","Traditional Arabic","Times New Roman",serif}.sm{font:500 12px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}</style></defs><rect width="100%" height="100%" rx="18" fill="url(#sky)"/>
+<text x="26" y="52" class="t">mPDF</text>
+<text x="26" y="76" class="s">104M installs</text>
+<g transform="translate(34 104)">
+  <rect width="112" height="142" rx="4" fill="#FBFBF7"/>
+  <text x="98" y="122" class="ar" font-size="16" font-weight="700" fill="#232A5C" text-anchor="end">مرحبا</text>
+  <rect x="14" y="20" width="84" height="5" rx="2" fill="#D6D7E3"/><rect x="14" y="32" width="70" height="5" rx="2" fill="#D6D7E3"/><rect x="14" y="44" width="78" height="5" rx="2" fill="#D6D7E3"/>
+  <text x="14" y="72" class="sm" fill="#2D5BD7" text-decoration="underline">Go to section 2</text>
+  <rect x="14" y="94" width="80" height="5" rx="2" fill="#D6D7E3"/><rect x="14" y="106" width="60" height="5" rx="2" fill="#D6D7E3"/>
+  
+</g>
+<g transform="translate(176 104)">
+  <rect width="112" height="142" rx="4" fill="#FBFBF7"/>
+  <rect x="14" y="16" width="84" height="16" rx="3" fill="#1F7A4D"/>
+  <text x="56" y="28" class="sm" fill="#FBFBF7" text-anchor="middle">Section 2</text>
+  <rect x="14" y="44" width="84" height="5" rx="2" fill="#D6D7E3"/><rect x="14" y="56" width="66" height="5" rx="2" fill="#D6D7E3"/><rect x="14" y="68" width="76" height="5" rx="2" fill="#D6D7E3"/>
+  
+</g>
+<path d="M88 168 C 86 120, 120 110, 140 96" fill="none" stroke="#E0435E" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="142" y="100" style="fill:#E0435E;font:700 22px Georgia,serif">?</text>
+<path d="M136 172 C 162 172, 164 128, 186 128" fill="none" stroke="#4CC38A" stroke-width="2.5"/>
+<path d="M180 122 L189 128 L180 134" fill="none" stroke="#4CC38A" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="56" y="268" class="sm" fill="#9A9DB5" text-anchor="middle">page 1</text><text x="232" y="268" class="sm" fill="#9A9DB5" text-anchor="middle">page 2</text>
+<text x="26" y="296" class="c">One Arabic word on a page sent</text>
+<text x="26" y="318" class="c">every internal link nowhere.</text>
+<text x="26" y="340" class="g">Broken since 2018. Fix sent.</text>
+</svg>

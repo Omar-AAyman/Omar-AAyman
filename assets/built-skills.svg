@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="330" viewBox="0 0 480 330" role="img" aria-label="laravel-arabic-skills: searching for احمد finds أَحْمَد, أحمد and إحمد, which a plain LIKE query misses. The Claude Code plugin also covers Hijri dates and Saudi and Egyptian IDs, with every snippet tested in CI.">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E1330"/><stop offset="1" stop-color="#232A5C"/></linearGradient><style>.t{font:700 26px Georgia,"Times New Roman",serif;fill:#F4F1E8}.s{font:400 15px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#A9AED6}.c{font:400 16px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#DCDDF0}.k{font:400 14px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#A9AED6}.v{font:600 17px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#F4F1E8}.ar{font-family:"Geeza Pro","Al Nile","Noto Naskh Arabic","Traditional Arabic","Times New Roman",serif}</style></defs><rect width="100%" height="100%" rx="18" fill="url(#sky)"/>
+<text x="28" y="50" class="t">laravel-arabic-skills</text>
+<text x="28" y="74" class="s">Claude Code plugin</text>
+<text x="28" y="112" class="k">Someone searches for</text>
+<rect x="28" y="122" width="424" height="46" rx="23" fill="#FBFBF7"/>
+<circle cx="420" cy="143" r="8" fill="none" stroke="#6B7095" stroke-width="2.2"/><path d="M426 149 L433 156" stroke="#6B7095" stroke-width="2.2" stroke-linecap="round"/>
+<text x="396" y="153" class="ar" font-size="22" font-weight="700" fill="#232A5C" text-anchor="end">احمد</text>
+<text x="28" y="200" class="k">and finds every spelling of the name</text>
+<g transform="translate(28 210)">
+  <rect width="132" height="50" rx="10" fill="#2E3670"/><text x="66" y="34" class="ar" font-size="22" font-weight="700" fill="#F4F1E8" text-anchor="middle">أَحْمَد</text>
+</g>
+<g transform="translate(174 210)">
+  <rect width="132" height="50" rx="10" fill="#2E3670"/><text x="66" y="34" class="ar" font-size="22" font-weight="700" fill="#F4F1E8" text-anchor="middle">أحمد</text>
+</g>
+<g transform="translate(320 210)">
+  <rect width="132" height="50" rx="10" fill="#2E3670"/><text x="66" y="34" class="ar" font-size="22" font-weight="700" fill="#F4F1E8" text-anchor="middle">إحمد</text>
+</g>
+<text x="28" y="304" class="c">A plain LIKE query finds none of them.</text>
+</svg>
