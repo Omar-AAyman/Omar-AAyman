@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:6d28d9&height=190&section=header&text=Omar%20Ayman&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Laravel%20%26%20PHP%20Backend%20Engineer%20%C2%B7%20Riyadh&descSize=18&descAlignY=58" alt="Omar Ayman, Laravel & PHP Backend Engineer, Riyadh" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:6d28d9&height=190&section=header&text=Omar%20Ayman&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Laravel%20%C2%B7%20PHP%20Backend%20Engineer%20%C2%B7%20Riyadh&descSize=18&descAlignY=58" alt="Omar Ayman, Laravel & PHP Backend Engineer, Riyadh" />
 </p>
 
 <p align="center">
