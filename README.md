@@ -30,6 +30,7 @@ I'm a backend engineer with 4+ years of Laravel and PHP. I work as a Mid-Level S
 
 | Project | What it shows | Live |
 | --- | --- | --- |
+| 🤖 [**laravel-arabic-skills**](https://github.com/Omar-AAyman/laravel-arabic-skills) | Claude Code plugin: skills for Arabic/RTL, Egyptian and Saudi data, Hijri (Umm al-Qura) dates and Arabic search in Laravel & Filament. All skill code is tested in CI | [Release](https://github.com/Omar-AAyman/laravel-arabic-skills/releases) |
 | 📦 [**laravel-egypt-validation**](https://github.com/Omar-AAyman/laravel-egypt-validation) | Open-source package: Egyptian national ID (birth date, gender, governorate), mobile + operator, IBAN, tax number and postal code rules, with Arabic and English messages. Tested on Laravel 12 and 13 | [Release](https://github.com/Omar-AAyman/laravel-egypt-validation/releases) |
 | [**Mini-LMS-Task**](https://github.com/Omar-AAyman/Mini-LMS-Task) | Laravel 12 LMS with Filament v3, Livewire, Alpine.js, policies, queued mail, and a Pest suite | [Student](http://mini-lms-task.kesug.com/) · [Admin](http://mini-lms-task.kesug.com/admin) |
 | [**electro-pi-task-management-api**](https://github.com/Omar-AAyman/electro-pi-task-management-api) | Laravel 13 task API with Sanctum, OpenAPI (Scramble), a Postman collection, tests, and overdue notifications | — |
