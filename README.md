@@ -6,11 +6,7 @@ I find the bugs that only show up in Arabic, inside the PHP libraries everyone s
 
 ### Fixed upstream
 
-<p align="center">
-  <a href="https://github.com/mpdf/mpdf/pull/2293"><img src="assets/fix-mpdf.svg" width="32%" alt="mPDF, 104M installs: one Arabic word on a page sent every internal link nowhere. Broken since 2018. Fix sent." /></a>
-  <a href="https://github.com/khaled-alshamaa/ar-php/pull/98"><img src="assets/fix-arphp.svg" width="32%" alt="Ar-PHP, 4.3M installs: two in three Hijri dates came out a day off. Every day from 1420 to 1499 AH checked." /></a>
-  <a href="https://github.com/mohamedsabil83/filament-hijri-picker/pull/42"><img src="assets/fix-picker.svg" width="32%" alt="filament-hijri-picker: it followed the tabular calendar, not Umm al-Qura. 8,269 failed checks, now none." /></a>
-</p>
+<p align="center"><a href="https://github.com/mpdf/mpdf/pull/2293"><img src="assets/fix-mpdf.svg" width="33.3%" alt="mPDF, 104M installs: one Arabic word on a page broke every internal link in the PDF. Broken since 2018." /></a><a href="https://github.com/khaled-alshamaa/ar-php/pull/98"><img src="assets/fix-arphp.svg" width="33.3%" alt="Ar-PHP, 4.3M installs: two in three Hijri dates came out a day off; 11 March 2024 showed 30 Sha'ban instead of 1 Ramadan. Every day from 1420 to 1499 AH checked." /></a><a href="https://github.com/mohamedsabil83/filament-hijri-picker/pull/42"><img src="assets/fix-picker.svg" width="33.3%" alt="filament-hijri-picker: it followed the tabular calendar, not Umm al-Qura. 8,269 wrong days, now none." /></a></p>
 
 <p align="center">
   <a href="https://github.com/mpdf/mpdf/pull/2293"><img src="https://img.shields.io/github/pulls/detail/state/mpdf/mpdf/2293?label=mPDF%20%232293&color=1F7A4D" alt="mPDF pull request status" /></a>
@@ -20,10 +16,7 @@ I find the bugs that only show up in Arabic, inside the PHP libraries everyone s
 
 ### Built
 
-<p align="center">
-  <a href="https://github.com/Omar-AAyman/laravel-egypt-validation"><img src="assets/built-egypt.svg" width="49%" alt="laravel-egypt-validation: a national ID typed in Arabic digits reads as born 15 March 1998, Cairo, male. Also mobile and landline numbers, IBANs and tax numbers." /></a>
-  <a href="https://github.com/Omar-AAyman/laravel-arabic-skills"><img src="assets/built-skills.svg" width="49%" alt="laravel-arabic-skills: searching for احمد finds أَحْمَد, أحمد and إحمد, which a plain LIKE query misses." /></a>
-</p>
+<p align="center"><a href="https://github.com/Omar-AAyman/laravel-egypt-validation"><img src="assets/built-egypt.svg" width="50%" alt="laravel-egypt-validation: the national ID ٢٩٨٠٣١٥٠١٠٠٣٩٨, typed in Arabic digits, reads as born 15 March 1998, Cairo, male. Also mobile and landline numbers, IBANs and tax numbers." /></a><a href="https://github.com/Omar-AAyman/laravel-arabic-skills"><img src="assets/built-skills.svg" width="50%" alt="laravel-arabic-skills, a Claude Code plugin: searching for احمد finds أَحْمَد, أحمد and إحمد, which a plain LIKE query misses." /></a></p>
 
 ### Day job
 
