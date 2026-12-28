@@ -7,7 +7,7 @@
 | Library | Installs | What broke in Arabic | Pull request |
 |---|--:|---|---|
 | [mPDF](https://github.com/mpdf/mpdf) | 104M | One Arabic word on a page broke every internal link. Open since 2018. | [![mPDF #2293](https://img.shields.io/github/pulls/detail/state/mpdf/mpdf/2293?label=%232293&color=1F7A4D)](https://github.com/mpdf/mpdf/pull/2293) |
-| [Ar-PHP](https://github.com/khaled-alshamaa/ar-php) | 4.3M | Two in three Hijri dates were a day off. | [![Ar-PHP #98](https://img.shields.io/github/pulls/detail/state/khaled-alshamaa/ar-php/98?label=%2398&color=1F7A4D)](https://github.com/khaled-alshamaa/ar-php/pull/98) |
+| [Ar-PHP](https://github.com/khaled-alshamaa/ar-php) | 4.3M | Two in three Hijri dates were a day off; Egyptian pound and two-dollar Arabic wording broke. | [![Ar-PHP #98](https://img.shields.io/github/pulls/detail/state/khaled-alshamaa/ar-php/98?label=%2398&color=1F7A4D)](https://github.com/khaled-alshamaa/ar-php/pull/98) [![Ar-PHP #99](https://img.shields.io/github/pulls/detail/state/khaled-alshamaa/ar-php/99?label=%2399&color=1F7A4D)](https://github.com/khaled-alshamaa/ar-php/pull/99) |
 | [filament-hijri-picker](https://github.com/mohamedsabil83/filament-hijri-picker) | 7.6K | Followed the tabular calendar instead of Umm al-Qura: 8,269 wrong days. | [![hijri-picker #42](https://img.shields.io/github/pulls/detail/state/mohamedsabil83/filament-hijri-picker/42?label=%2342&color=1F7A4D)](https://github.com/mohamedsabil83/filament-hijri-picker/pull/42) |
 
 ### Built
